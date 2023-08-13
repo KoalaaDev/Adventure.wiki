@@ -11,5 +11,4 @@ First, we give a name to the screen.
         startGame.render(g); // Render the "Start Game" button component
     }
 
-
-xcxdccsd
+# scs
