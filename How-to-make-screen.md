@@ -10,3 +10,6 @@ First, we give a name to the screen.
         super.render(g); // Render the base screen
         startGame.render(g); // Render the "Start Game" button component
     }
+
+
+xcxdccsd
