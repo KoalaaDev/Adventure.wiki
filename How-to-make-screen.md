@@ -1,3 +1,4 @@
+```java
 public TitleScreen() {
         super("title"); // Set a unique identifier for this screen
     }
