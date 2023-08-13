@@ -1,4 +1,32 @@
 Welcome to the Adventure Wiki!
+# Project Tree
+```bash
+.
+├── audio
+├── images
+├── localisation
+├── maps
+├── sprites/
+│   ├── entities
+│   └── heroes
+├── src/
+│   └── com/
+│       └── litiengine/
+│           └── Adventure/
+│               ├── abilities
+│               ├── animations
+│               ├── collisions
+│               ├── entities
+│               ├── graphics
+│               ├── hp
+│               ├── inputs
+│               ├── screens
+│               ├── utilities
+│               ├── GameManager.java
+│               └── Program.Java
+├── build.gradle
+└── config.properties
+```
 # Tools to get started!
 
 Please install the following tools
