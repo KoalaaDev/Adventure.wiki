@@ -1,5 +1,5 @@
 Welcome to the Adventure Wiki!
-# [Project] Tools to get started!
+# Tools to get started!
 
 Please install the following tools
 
